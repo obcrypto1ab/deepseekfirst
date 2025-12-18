@@ -1,0 +1,20 @@
+# Database
+DATABASE_URL="file:./data.db"
+
+# Authentication
+JWT_SECRET="your-super-secret-jwt-key-change-in-production"
+NEXTAUTH_SECRET="your-nextauth-secret"
+NEXTAUTH_URL="http://localhost:3000"
+
+# Admin
+ADMIN_EMAIL="admin@genz.com"
+ADMIN_INITIAL_PASSWORD="admin123"
+
+# App Settings
+APP_NAME="GEN-Z Generation Stronger"
+APP_DESCRIPTION="AI-powered content generation for the next generation"
+
+# AI Configuration (Placeholder)
+AI_API_KEY="placeholder"
+AI_API_URL="https://api.openai.com/v1"
+AI_MODEL="gpt-4"

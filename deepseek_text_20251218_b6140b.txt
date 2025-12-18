@@ -1,0 +1,30 @@
+gen-z-generation-stronger/
+├── app/
+│   ├── (admin)/
+│   │   ├── login/
+│   │   ├── dashboard/
+│   │   └── settings/
+│   ├── (auth)/
+│   │   └── login/
+│   ├── (main)/
+│   │   ├── page.tsx
+│   │   ├── dashboard/
+│   │   └── upload/
+│   ├── api/
+│   │   ├── auth/
+│   │   ├── admin/
+│   │   ├── upload/
+│   │   └── ai/
+│   ├── layout.tsx
+│   └── globals.css
+├── lib/
+│   ├── database/
+│   ├── auth/
+│   ├── utils/
+│   └── ai/
+├── components/
+│   ├── ui/
+│   ├── admin/
+│   └── main/
+├── public/
+└── .env.local
